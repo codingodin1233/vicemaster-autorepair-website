@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-07T04:47:04.975Z",
+        "reason": "agent: only .flow drift (site-kit PATTERNS.md B moving background, alternate 2D drift, in the plan Jam approved; off under reduced motion)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-07T04:47:05.267Z",
+        "reason": "agent: sections inset by .wrap width + 80-128px padding-block; list and hours rows have 12-16px padding-block; checked in browser at 1440/390/360"
+      }
+    ]
+  }
+}

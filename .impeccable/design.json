@@ -1,0 +1,571 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T13:00:00+08:00",
+  "title": "Design System: Mastervice Autoshop",
+  "extensions": {
+    "colorMeta": {
+      "action-red": {
+        "role": "primary",
+        "displayName": "Logo Action Red",
+        "canonical": "oklch(52.7% 0.213 28)",
+        "tonalRamp": [
+          "#2b0000",
+          "#520405",
+          "#7f0b0d",
+          "#ba0d14",
+          "#e3483f",
+          "#ff7f72",
+          "#fdc0b7",
+          "#ffe9e5"
+        ]
+      },
+      "action-red-bright": {
+        "role": "primary",
+        "displayName": "Pressed-Lamp Red",
+        "canonical": "oklch(56.8% 0.224 27)",
+        "tonalRamp": [
+          "#2a0001",
+          "#540004",
+          "#81000a",
+          "#b61c1f",
+          "#e7423d",
+          "#fb8277",
+          "#fbc0b9",
+          "#fee9e6"
+        ]
+      },
+      "swoosh-navy": {
+        "role": "secondary",
+        "displayName": "Swoosh Navy",
+        "canonical": "oklch(24.3% 0.066 259)",
+        "tonalRamp": [
+          "#091220",
+          "#1c293e",
+          "#32435e",
+          "#4e6487",
+          "#7187ab",
+          "#99acca",
+          "#c2d2eb",
+          "#e6effe"
+        ]
+      },
+      "navy-raised": {
+        "role": "secondary",
+        "displayName": "Raised Navy",
+        "canonical": "oklch(28.5% 0.076 260)",
+        "tonalRamp": [
+          "#081122",
+          "#1b2940",
+          "#304361",
+          "#4b648c",
+          "#6e87b0",
+          "#96accf",
+          "#c1d2ee",
+          "#e6effe"
+        ]
+      },
+      "navy-deep": {
+        "role": "secondary",
+        "displayName": "Footer Navy",
+        "canonical": "oklch(20.8% 0.056 260)",
+        "tonalRamp": [
+          "#0a121e",
+          "#1f293a",
+          "#354359",
+          "#526481",
+          "#7587a5",
+          "#9cacc5",
+          "#c5d2e7",
+          "#e6effe"
+        ]
+      },
+      "workshop-blue": {
+        "role": "tertiary",
+        "displayName": "Workshop Blue",
+        "canonical": "oklch(46.3% 0.105 254)",
+        "tonalRamp": [
+          "#011128",
+          "#0e2949",
+          "#21436c",
+          "#39659a",
+          "#5d89bf",
+          "#89aedc",
+          "#b6d4f9",
+          "#e4f0fe"
+        ]
+      },
+      "workshop-blue-on-navy": {
+        "role": "tertiary",
+        "displayName": "Workshop Blue on Navy",
+        "canonical": "oklch(76.0% 0.079 255)",
+        "tonalRamp": [
+          "#051222",
+          "#172a41",
+          "#2b4462",
+          "#46658d",
+          "#6988b1",
+          "#92add0",
+          "#bdd3ef",
+          "#e4f0ff"
+        ]
+      },
+      "open-green": {
+        "role": "status",
+        "displayName": "Open Green",
+        "canonical": "oklch(54.7% 0.132 153)",
+        "tonalRamp": [
+          "#001707",
+          "#043218",
+          "#0a502a",
+          "#0e7740",
+          "#439b63",
+          "#79bd8e",
+          "#abe0ba",
+          "#d1fbdc"
+        ]
+      },
+      "open-green-on-navy": {
+        "role": "status",
+        "displayName": "Open Green on Navy",
+        "canonical": "oklch(72.6% 0.171 152)",
+        "tonalRamp": [
+          "#001806",
+          "#023216",
+          "#055028",
+          "#03773c",
+          "#18a055",
+          "#66c283",
+          "#9fe4b2",
+          "#c8fed6"
+        ]
+      },
+      "service-paper": {
+        "role": "neutral",
+        "displayName": "Service Paper",
+        "canonical": "oklch(97.9% 0.003 265)",
+        "tonalRamp": [
+          "#111213",
+          "#28292a",
+          "#424244",
+          "#626365",
+          "#858688",
+          "#aaabad",
+          "#d0d1d3",
+          "#edeef0"
+        ]
+      },
+      "band-grey": {
+        "role": "neutral",
+        "displayName": "Band Grey",
+        "canonical": "oklch(95.6% 0.007 248)",
+        "tonalRamp": [
+          "#0f1215",
+          "#26292c",
+          "#404346",
+          "#606467",
+          "#83878a",
+          "#a7abaf",
+          "#cdd1d5",
+          "#ebeff3"
+        ]
+      },
+      "card-white": {
+        "role": "neutral",
+        "displayName": "Card White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "#121212",
+          "#292929",
+          "#424242",
+          "#636363",
+          "#868686",
+          "#ababab",
+          "#d1d1d1",
+          "#eeeeee"
+        ]
+      },
+      "well-grey": {
+        "role": "neutral",
+        "displayName": "Well Grey",
+        "canonical": "oklch(96.9% 0.005 248)",
+        "tonalRamp": [
+          "#101214",
+          "#27292b",
+          "#404345",
+          "#616366",
+          "#848689",
+          "#a8abae",
+          "#ced1d4",
+          "#eceff2"
+        ]
+      },
+      "skeleton-grey": {
+        "role": "neutral",
+        "displayName": "Skeleton Grey",
+        "canonical": "oklch(92.9% 0.010 253)",
+        "tonalRamp": [
+          "#0f1216",
+          "#26292e",
+          "#3f4348",
+          "#5f6469",
+          "#82878c",
+          "#a7abb1",
+          "#cdd1d7",
+          "#eaeff5"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "rgb(11 31 63 / 0.74)",
+        "tonalRamp": [
+          "#091220",
+          "#1c293e",
+          "#32435e",
+          "#4e6487",
+          "#7187ab",
+          "#99acca",
+          "#c2d2eb",
+          "#e6effe"
+        ]
+      },
+      "ink-quiet": {
+        "role": "neutral",
+        "displayName": "Ink Quiet",
+        "canonical": "rgb(11 31 63 / 0.58)",
+        "tonalRamp": [
+          "#091220",
+          "#1c293e",
+          "#32435e",
+          "#4e6487",
+          "#7187ab",
+          "#99acca",
+          "#c2d2eb",
+          "#e6effe"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgb(11 31 63 / 0.1)",
+        "tonalRamp": [
+          "#091220",
+          "#1c293e",
+          "#32435e",
+          "#4e6487",
+          "#7187ab",
+          "#99acca",
+          "#c2d2eb",
+          "#e6effe"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero headline only, two-tone with the full-strength phrase on its own line."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings, always two-tone; scaled to clamp(36px, 5vw, 68px) for the closing call."
+      },
+      "title-lg": {
+        "displayName": "Title Large",
+        "purpose": "The heading inside an open services deck card."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and list-item headings; FAQ questions at 18px."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "One-paragraph intro under a heading, 52 to 62ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 62ch max; 16px under 860px and inside cards."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons and text links; 15px in the header nav and town pills."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift",
+        "value": "0 12px 32px -12px rgb(11 31 63 / 0.18), 0 2px 6px -1px rgb(11 31 63 / 0.08)",
+        "purpose": "Every resting card, photo frame and map on light surfaces."
+      },
+      {
+        "name": "lift-hi",
+        "value": "0 24px 48px -16px rgb(11 31 63 / 0.26), 0 4px 10px -2px rgb(11 31 63 / 0.1)",
+        "purpose": "Hovered clickable cards and folded deck tabs, with a 4px rise."
+      },
+      {
+        "name": "lift-on-navy",
+        "value": "0 1px 0 rgb(255 255 255 / 0.07) inset, 0 12px 32px -12px rgb(0 0 0 / 0.6), 0 2px 6px -1px rgb(0 0 0 / 0.3)",
+        "purpose": "Cards inside navy sections."
+      },
+      {
+        "name": "action-glow",
+        "value": "0 1px 0 rgb(255 255 255 / 0.22) inset, 0 6px 16px -6px rgb(201 5 19 / 0.55)",
+        "purpose": "Primary buttons at rest."
+      },
+      {
+        "name": "action-glow-hover",
+        "value": "0 1px 0 rgb(255 255 255 / 0.22) inset, 0 10px 22px -8px rgb(201 5 19 / 0.6)",
+        "purpose": "Primary buttons on hover."
+      },
+      {
+        "name": "pill-rest",
+        "value": "0 1px 2px rgb(11 31 63 / 0.08)",
+        "purpose": "Small pills sitting on Band Grey."
+      },
+      {
+        "name": "header-hairline",
+        "value": "0 1px 0 rgb(11 31 63 / 0.1)",
+        "purpose": "Bottom edge of the scrolled, frosted header."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-settle",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default easing for every state change: lifts, chips, arrows, deck, image fades."
+      },
+      {
+        "name": "arrow-draw",
+        "value": "0.35s",
+        "purpose": "Chevron shaft draws in and head slides 2px on hover, focus or press."
+      },
+      {
+        "name": "card-lift",
+        "value": "0.4s",
+        "purpose": "Card rise and shadow change; corner chip colour and scale."
+      },
+      {
+        "name": "button",
+        "value": "0.3s",
+        "purpose": "Button rise, colour and shadow."
+      },
+      {
+        "name": "deck-fold",
+        "value": "0.8s",
+        "purpose": "Services deck width change; panel content fades in 0.5s after a 0.25s delay."
+      },
+      {
+        "name": "heading-entrance",
+        "value": "1500ms, rise 24px at the centre then glide into place (cubic-bezier(0.65, 0, 0.35, 1) second leg)",
+        "purpose": "Section and closing-call headings, once, when scrolled into view."
+      },
+      {
+        "name": "image-fade",
+        "value": "0.6s (hero 0.8s)",
+        "purpose": "Photos fade in over their skeleton once loaded."
+      },
+      {
+        "name": "skeleton-shimmer",
+        "value": "1.4s linear infinite",
+        "purpose": "Diagonal shimmer on loading photos, thumbnails and maps."
+      },
+      {
+        "name": "status-ping",
+        "value": "2.4s infinite",
+        "purpose": "Ping ring on the open-now dot."
+      },
+      {
+        "name": "flow-drift",
+        "value": "15s and 17s ease-in-out infinite alternate",
+        "purpose": "Two blurred glows drifting behind the closing call."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "xs",
+        "value": "370px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      },
+      {
+        "name": "header-collapse",
+        "value": "860px"
+      },
+      {
+        "name": "deck",
+        "value": "900px"
+      },
+      {
+        "name": "stack",
+        "value": "960px"
+      },
+      {
+        "name": "nav-tight",
+        "value": "1040px"
+      },
+      {
+        "name": "container",
+        "value": "1200px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The red pill for the one action that matters (Call). Red means press.",
+      "html": "<a class=\"ds-btn\" href=\"#\"><svg class=\"ds-ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6.6 3.5h2.7l1.5 4.2-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4.2 1.5v2.7a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z\"/></svg>Call 0966-277-7677</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 999px; font: 600 16px/1 var(--f-body, 'Public Sans', system-ui, sans-serif); letter-spacing: -0.005em; text-decoration: none; background: var(--accent, #c90513); color: #fff; box-shadow: 0 1px 0 rgb(255 255 255 / 0.22) inset, 0 6px 16px -6px rgb(201 5 19 / 0.55); transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s; } .ds-ic { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; } .ds-btn:hover { transform: translateY(-1px); background: var(--accent-hi, #dc1420); box-shadow: 0 1px 0 rgb(255 255 255 / 0.22) inset, 0 10px 22px -8px rgb(201 5 19 / 0.6); } .ds-btn:active { transform: scale(0.98); } .ds-btn:focus-visible { outline: 2px solid #c90513; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button on Navy",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action beside the red Call button, shown here on a navy band.",
+      "html": "<div class=\"ds-navy\"><a class=\"ds-btn-ghost\" href=\"#\">Message us on Facebook<svg class=\"ds-arw\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"ds-arw-line\" d=\"M2.5 8h10\"/><path class=\"ds-arw-head\" d=\"M6.5 4l4 4-4 4\"/></svg></a></div>",
+      "css": ".ds-navy { background: #0b1f3f; padding: 24px; } .ds-btn-ghost { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 999px; font: 600 16px/1 'Public Sans', system-ui, sans-serif; text-decoration: none; color: #fff; background: transparent; box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.32); transition: background 0.3s, box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-ghost:hover { background: rgb(255 255 255 / 0.08); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.6); } .ds-btn-ghost:focus-visible { outline: 2px solid #fff; outline-offset: 3px; } .ds-arw { width: 16px; height: 16px; overflow: visible; margin-right: -4px; } .ds-arw-line { stroke-dasharray: 10; stroke-dashoffset: 10; transition: stroke-dashoffset 0.35s cubic-bezier(0.16, 1, 0.3, 1); } .ds-arw-head { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-ghost:is(:hover, :focus-visible, :active) .ds-arw-line { stroke-dashoffset: 0; } .ds-btn-ghost:is(:hover, :focus-visible, :active) .ds-arw-head { transform: translateX(2px); }"
+    },
+    {
+      "name": "Text Link (chevron to arrow)",
+      "kind": "custom",
+      "refersTo": "button-quiet",
+      "description": "Navy label with a red chevron whose shaft draws in on hover, focus or press.",
+      "html": "<a class=\"ds-link\" href=\"#\">See everything in a PMS<svg class=\"ds-arw\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path class=\"ds-arw-line\" d=\"M2.5 8h10\"/><path class=\"ds-arw-head\" d=\"M6.5 4l4 4-4 4\"/></svg></a>",
+      "css": ".ds-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: #0b1f3f; font: 600 16px/1 'Public Sans', system-ui, sans-serif; text-decoration: none; text-underline-offset: 4px; } .ds-link .ds-arw { width: 16px; height: 16px; overflow: visible; color: #c90513; } .ds-arw-line { stroke-dasharray: 10; stroke-dashoffset: 10; transition: stroke-dashoffset 0.35s cubic-bezier(0.16, 1, 0.3, 1); } .ds-arw-head { transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1); } .ds-link:hover { text-decoration: underline; text-decoration-color: rgb(11 31 63 / 0.58); } .ds-link:is(:hover, :focus-visible, :active) .ds-arw-line { stroke-dashoffset: 0; } .ds-link:is(:hover, :focus-visible, :active) .ds-arw-head { transform: translateX(2px); } .ds-link:focus-visible { outline: 2px solid #c90513; outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Clickable Card with Corner Chip",
+      "kind": "card",
+      "refersTo": "card-raised",
+      "description": "Borderless raised card that lifts on hover while its corner chip turns red and spreads.",
+      "html": "<a class=\"ds-card\" href=\"#\"><span class=\"ds-chip\" aria-hidden=\"true\"><svg viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g class=\"ds-x1\"><path d=\"M9.5 2.5h4v4\"/><path d=\"M13.5 2.5 9 7\"/></g><g class=\"ds-x2\"><path d=\"M6.5 13.5h-4v-4\"/><path d=\"M2.5 13.5 7 9\"/></g></svg></span><h3 class=\"ds-card-title\">Lucena City <span class=\"ds-tag\">Main branch</span></h3><p class=\"ds-card-text\">Brgy. Ibabang Talim, Quezon Eco-Tourism Road, Lucena City, Quezon 4301</p></a>",
+      "css": ".ds-card { position: relative; display: grid; gap: 12px; max-width: 460px; padding: 32px 80px 24px 32px; border-radius: 14px; background: #fff; color: #0b1f3f; text-decoration: none; box-shadow: 0 12px 32px -12px rgb(11 31 63 / 0.18), 0 2px 6px -1px rgb(11 31 63 / 0.08); transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1); } .ds-card-title { margin: 0; font: 700 21px/1.25 'Archivo', 'Arial Narrow', sans-serif; letter-spacing: -0.012em; } .ds-card-text { margin: 0; font: 400 16px/1.6 'Public Sans', system-ui, sans-serif; color: rgb(11 31 63 / 0.74); } .ds-tag { display: inline-flex; align-items: center; height: 24px; padding: 0 8px; margin-left: 8px; vertical-align: 3px; border-radius: 6px; font: 600 12px/1 'Public Sans', system-ui, sans-serif; color: rgb(11 31 63 / 0.74); background: #f2f5f8; } .ds-chip { position: absolute; top: 20px; right: 20px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #f2f5f8; color: #0b1f3f; transition: background 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.3s, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); } .ds-chip svg { width: 18px; height: 18px; overflow: visible; } .ds-x1, .ds-x2 { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); } .ds-card:hover { transform: translateY(-4px); box-shadow: 0 24px 48px -16px rgb(11 31 63 / 0.26), 0 4px 10px -2px rgb(11 31 63 / 0.1); } .ds-card:active { transform: translateY(-1px) scale(0.995); } .ds-card:is(:hover, :focus-visible, :active) .ds-chip { background: #c90513; color: #fff; transform: scale(1.08); } .ds-card:is(:hover, :focus-visible, :active) .ds-x1 { transform: translate(1.5px, -1.5px); } .ds-card:is(:hover, :focus-visible, :active) .ds-x2 { transform: translate(-1.5px, 1.5px); } .ds-card:focus-visible { outline: 2px solid #c90513; outline-offset: 3px; }"
+    },
+    {
+      "name": "Two-Tone Section Heading",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "One sentence, one font: the quiet phrase in Ink Quiet, the phrase that matters at full strength.",
+      "html": "<h2 class=\"ds-h2\">From routine PMS <span class=\"ds-em\">to a full overhaul.</span></h2>",
+      "css": ".ds-h2 { margin: 0; font: 800 clamp(32px, 3.9vw, 52px)/1.06 'Archivo', 'Arial Narrow', sans-serif; letter-spacing: -0.028em; color: rgb(11 31 63 / 0.58); text-wrap: balance; } .ds-em { color: #0b1f3f; }"
+    },
+    {
+      "name": "FAQ Item",
+      "kind": "custom",
+      "refersTo": "faq-item",
+      "description": "Each question is its own raised card; the plus chip turns red on hover and collapses to a minus when open.",
+      "html": "<details class=\"ds-qa\"><summary>Do I need an appointment?<svg class=\"ds-plus\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"ds-v\" d=\"M8 3v10\"/><path d=\"M3 8h10\"/></svg></summary><p>Walk-ins are welcome from 1:00 to 5:00 PM, Monday to Saturday.</p></details>",
+      "css": ".ds-qa { max-width: 560px; border-radius: 14px; background: #fff; box-shadow: 0 12px 32px -12px rgb(11 31 63 / 0.18), 0 2px 6px -1px rgb(11 31 63 / 0.08); } .ds-qa summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding: 16px 24px; font: 700 18px/1.35 'Archivo', 'Arial Narrow', sans-serif; letter-spacing: -0.01em; color: #0b1f3f; } .ds-qa summary::-webkit-details-marker { display: none; } .ds-qa summary:focus-visible { outline: 2px solid #c90513; outline-offset: -2px; border-radius: 14px; } .ds-plus { width: 40px; height: 40px; padding: 12px; flex: none; box-sizing: border-box; border-radius: 12px; background: #f2f5f8; transition: background 0.3s, color 0.3s; } .ds-v { transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); transform-origin: 8px 8px; } .ds-qa[open] .ds-v { transform: scaleY(0); } .ds-qa summary:is(:hover, :active) .ds-plus { background: #c90513; color: #fff; } .ds-qa p { margin: 0; padding: 0 24px 24px; font: 400 16px/1.6 'Public Sans', system-ui, sans-serif; color: rgb(11 31 63 / 0.74); }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "button-primary",
+      "description": "Scrolled-state header: frosted paper, quiet links, compact red Call pill at the end.",
+      "html": "<header class=\"ds-top\"><span class=\"ds-brand\">Mastervice<span class=\"ds-brand-sub\">AUTOSHOP</span></span><nav class=\"ds-nav\"><a href=\"#\">Services</a><a href=\"#\">PMS</a><a href=\"#\">Branches &amp; hours</a><a href=\"#\">FAQ</a><a class=\"ds-nav-cta\" href=\"#\">0966-277-7677</a></nav></header>",
+      "css": ".ds-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 72px; padding: 0 24px; background: rgb(247 248 250 / 0.86); color: #0b1f3f; backdrop-filter: blur(14px) saturate(150%); box-shadow: 0 1px 0 rgb(11 31 63 / 0.1); } .ds-brand { display: grid; font: 800 20px/0.95 'Archivo', 'Arial Narrow', sans-serif; letter-spacing: -0.02em; text-transform: uppercase; } .ds-brand-sub { font: 600 11px/1.2 'Public Sans', system-ui, sans-serif; letter-spacing: 0.24em; opacity: 0.74; margin-top: 3px; } .ds-nav { display: flex; align-items: center; gap: 32px; } .ds-nav a:not(.ds-nav-cta) { color: inherit; opacity: 0.8; text-decoration: none; font: 500 15px/1 'Public Sans', system-ui, sans-serif; padding-block: 12px; transition: opacity 0.2s; } .ds-nav a:not(.ds-nav-cta):hover { opacity: 1; } .ds-nav a:focus-visible { outline: 2px solid #c90513; outline-offset: 3px; border-radius: 4px; } .ds-nav-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #c90513; color: #fff; font: 600 15px/1 'Public Sans', system-ui, sans-serif; text-decoration: none; box-shadow: 0 1px 0 rgb(255 255 255 / 0.22) inset, 0 6px 16px -6px rgb(201 5 19 / 0.55); transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s; } .ds-nav-cta:hover { background: #dc1420; transform: translateY(-1px); }"
+    },
+    {
+      "name": "Live Status Line",
+      "kind": "custom",
+      "refersTo": "body",
+      "description": "Open/closed sentence from the Asia/Manila clock; the green dot pings only while open.",
+      "html": "<p class=\"ds-status\"><span class=\"ds-dot\" aria-hidden=\"true\"></span><span>Open now until 5:00 PM. Walk-ins from 1:00 PM.</span></p>",
+      "css": ".ds-status { display: inline-flex; align-items: flex-start; gap: 12px; margin: 0; font: 500 15px/1.6 'Public Sans', system-ui, sans-serif; color: rgb(11 31 63 / 0.74); } .ds-dot { position: relative; flex: none; width: 10px; height: 10px; margin-top: 7px; border-radius: 50%; background: #17864a; } .ds-dot::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid #34c46f; opacity: 0; animation: ds-ping 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite; } @keyframes ds-ping { 0% { transform: scale(0.6); opacity: 0.7; } 100% { transform: scale(1.6); opacity: 0; } } @media (prefers-reduced-motion: reduce) { .ds-dot::after { animation: none; } }"
+    },
+    {
+      "name": "Photo Skeleton",
+      "kind": "custom",
+      "refersTo": "card-raised",
+      "description": "Where a photo or map will load: a rounded frame with a diagonal shimmer that stops when the image arrives.",
+      "html": "<div class=\"ds-photo\" role=\"img\" aria-label=\"Photo loading\"></div>",
+      "css": ".ds-photo { width: 320px; aspect-ratio: 4 / 3; border-radius: 14px; overflow: hidden; background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / 0.6) 50%, transparent 70%) #e3e8ee; background-size: 250% 100%; animation: ds-sk 1.4s linear infinite; box-shadow: 0 12px 32px -12px rgb(11 31 63 / 0.18), 0 2px 6px -1px rgb(11 31 63 / 0.08); } @keyframes ds-sk { from { background-position: 100% 0; } to { background-position: -150% 0; } } @media (prefers-reduced-motion: reduce) { .ds-photo { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Service-Centre Front Desk",
+    "overview": "The site behaves like the clean reception counter of a well-run service centre, not the greasy back bay. Everything a driver needs at the counter (the phone number, whether the shop is open right now, which branch is closer, what a PMS actually covers) sits within one thumb, on bright off-white paper, under deep navy taken from the swoosh in the Mastervice logo. It is bold and trustworthy first, with a layer of quiet, precise polish: soft raised cards, a chevron that grows into an arrow, a services deck that folds open.\n\nDensity is calm. Long pages are paced by alternating bands (service paper, cool band grey, deep navy) so each section reads as its own counter. The palette follows a strict 60/30/10 split: light surfaces dominate, navy carries the hero, the \"why\" band, the closing call and the footer, and the logo's red is spent only on things you press. The world deliberately refuses the auto-repair category default: no dark gritty garage, no gear icons, no cartoon cars.\n\nThe system was built to be read on a phone, outdoors, in sunlight. Contrast levels are fixed, text never sits on a busy photo without a navy scrim, and every tap target is at least 44px.",
+    "keyCharacteristics": [
+      "Light, high-contrast service-centre surfaces; navy as the structural colour; red only on actions.",
+      "Archivo 800 headings in two tones (quiet phrase, then the phrase that matters at full strength).",
+      "Borderless white cards lifted by a soft navy shadow with a real offset.",
+      "One motion vocabulary: slow-settling ease, cards lift on hover, chevrons grow into arrows, headings glide in.",
+      "Photos load behind a shimmering skeleton, never a blank hole."
+    ],
+    "rules": [
+      {
+        "name": "The Red Means Press Rule",
+        "body": "Logo red appears only on things a visitor can press (buttons, chips and `+` chips in their hover or press state, the arrow inside a link, the focus ring). Two sanctioned exceptions, both inherited from the brand or the house kit: the short red tick in the logo mark, and one of the two drifting glows behind the closing call. Nothing informational is ever red.",
+        "section": "colors"
+      },
+      {
+        "name": "The 60/30/10 Rule",
+        "body": "Light paper and greys carry about 60% of the page, swoosh navy about 30%, logo red about 10% or less. If a screen looks red, an action has been diluted.",
+        "section": "colors"
+      },
+      {
+        "name": "The Meaning-Only Green Rule",
+        "body": "Green exists for one fact: the shop is open right now. A closed shop shows a neutral grey dot.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Tone Heading Rule",
+        "body": "Every section heading is one sentence in one font, split into a quiet phrase (Ink Quiet) and the phrase that matters at full strength (Swoosh Navy, or white on navy). Never a second colour, never a second font, never gradient text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Faces Rule",
+        "body": "Archivo is for headings, the brand name, FAQ questions and deck tab names. Everything else, including buttons, is Public Sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Alternating Band Rule",
+        "body": "Consecutive sections alternate Service Paper, Band Grey and Swoosh Navy, so the eye always knows where one counter ends; two adjacent light sections also get a hairline between them.",
+        "section": "layout"
+      },
+      {
+        "name": "The One-Thumb Rule",
+        "body": "On phones the Call button is always in the header, and every tap target is at least 44px tall.",
+        "section": "layout"
+      },
+      {
+        "name": "The Lift-Not-Line Rule",
+        "body": "A card is separated from the page by colour step and shadow, never by a border. Hairlines are for dividing rows inside a card or sections from each other.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hover Lifts Rule",
+        "body": "Anything clickable that looks like a card rises 4px to Lift High on hover and dips slightly on press (translateY(-1px) scale(0.995)).",
+        "section": "elevation"
+      },
+      {
+        "name": "The Soft Square Chip Rule",
+        "body": "Every icon-only affordance is a 40px soft square (12px radius) on Well Grey; only buttons and pills are fully round.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** keep logo red on pressable things only (The Red Means Press Rule), and keep the phone Call button one tap away on every viewport.",
+      "**Do** split every section heading into a quiet phrase and a full-strength phrase in the same font and weight.",
+      "**Do** raise cards with the Lift shadow and a one-step lighter surface instead of a border.",
+      "**Do** alternate Service Paper, Band Grey and Swoosh Navy bands down the page.",
+      "**Do** put a navy scrim between any photo and the text over it.",
+      "**Do** use the slow-settle ease (cubic-bezier(0.16, 1, 0.3, 1)) for every state change, and drop all motion under prefers-reduced-motion.",
+      "**Do** draw icons as 1.6 to 1.75 stroke line SVGs inside soft-square wells.",
+      "**Do** show a shimmering skeleton wherever an image or map will load."
+    ],
+    "donts": [
+      "**Don't** use red for information, decoration, prices or emphasis; the only non-action reds are the logo-mark tick and the closing call's drifting glow.",
+      "**Don't** fall back on the category default: dark gritty garage textures, gear icons, cartoon cars.",
+      "**Don't** add eyebrow or kicker labels above headings.",
+      "**Don't** use gradient text, grain, or a coloured bar down one side of a card.",
+      "**Don't** use hard, zero-blur offset shadows; every shadow here is soft and navy-tinted.",
+      "**Don't** use blur as decoration; the only backdrop blur is the scrolled header's legibility frost.",
+      "**Don't** use emoji or icon fonts as icons.",
+      "**Don't** set body copy in Ink Quiet; it is for large heading text only.",
+      "**Don't** use green for anything except the open status."
+    ]
+  }
+}
